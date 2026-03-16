@@ -1,0 +1,13 @@
+.git
+.vscode
+.gemini
+.agents
+.agent
+node_modules
+bin
+*.db
+*.log
+docker-compose.yml
+Dockerfile
+.dockerignore
+/Users/omartamer/.gemini/antigravity/brain

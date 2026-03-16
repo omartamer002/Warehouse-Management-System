@@ -1,0 +1,28 @@
+# Go
+main
+/app
+/bin
+*.exe
+*.test
+*.prof
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+/data/*.db
+
+# Docker
+.docker
+docker-compose.override.yml
+
+# IDEs/Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+/Users/omartamer/.gemini/antigravity/brain/
